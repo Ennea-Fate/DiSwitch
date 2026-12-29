@@ -1,0 +1,11 @@
+[Desktop Entry]
+Type=Application
+Name=DiSwitch
+Comment=Monitor input switching over DDC/CI
+Comment[ru]=Переключение входов монитора по DDC/CI
+Exec="@DISWITCH_BIN@" --settings
+Icon=diswitch
+Terminal=false
+Categories=Utility;
+Keywords=monitor;input;ddc;ddcutil;displayport;hdmi;монитор;вход;
+StartupNotify=false

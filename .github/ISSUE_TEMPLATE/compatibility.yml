@@ -1,0 +1,23 @@
+name: Monitor compatibility
+description: Share a working or partially working display setup
+body:
+  - type: input
+    id: model
+    attributes:
+      label: Monitor model and firmware (omit serial number)
+    validations:
+      required: true
+  - type: textarea
+    id: setup
+    attributes:
+      label: Hardware and software
+      description: DiSwitch version, OS, desktop, graphics adapter, cable or dock on each host.
+    validations:
+      required: true
+  - type: textarea
+    id: results
+    attributes:
+      label: Input codes and results per direction
+      description: Which inputs were active? Did VCP 0x60 reads work? What happened after switching? Do not paste raw EDID.
+    validations:
+      required: true

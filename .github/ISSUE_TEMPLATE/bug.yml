@@ -1,0 +1,26 @@
+name: Bug report
+description: Report a reproducible problem with DiSwitch
+body:
+  - type: markdown
+    attributes:
+      value: "For security issues use private reporting. Remove serial numbers, usernames and local paths."
+  - type: input
+    id: version
+    attributes:
+      label: DiSwitch version and installation method
+    validations:
+      required: true
+  - type: textarea
+    id: environment
+    attributes:
+      label: Environment
+      description: OS version, desktop/session, GPU, monitor model, cables, dock and ddcutil version if relevant.
+    validations:
+      required: true
+  - type: textarea
+    id: reproduction
+    attributes:
+      label: Steps, expected result and actual result
+      description: Include the active input, intended input and any sanitized error message.
+    validations:
+      required: true

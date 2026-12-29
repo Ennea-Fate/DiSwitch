@@ -1,0 +1,10 @@
+[Desktop Entry]
+Type=Application
+Name=DiSwitch
+Comment=Switch monitor inputs
+Comment[ru]=Переключение входов монитора
+Exec="@DISWITCH_BIN@"
+Icon=diswitch
+Terminal=false
+StartupNotify=false
+X-GNOME-Autostart-enabled=true
